@@ -1,0 +1,2 @@
+# LNV_Idea_Pad_Slim5_GDN_300x600_AMD_2
+LNV_Idea_Pad_Slim5_GDN_300x600_AMD_2
